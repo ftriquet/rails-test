@@ -9,7 +9,9 @@ Rails.application.routes.draw do
   get "test/:user_id" => "test#show"
 
   # Users routes
-  resources :users, only: [:show]
+  resources :users, only: [:show] do
+    resource :subscription, only: [:show, :create]
+  end
 
   # Defines the root path route ("/")
   # root "posts#index"

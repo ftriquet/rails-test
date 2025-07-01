@@ -21,3 +21,4 @@ You will integrate with a payment processor service. You can expect this service
 Authentication and user management is out of scope
 Handling balances and investments is out of scope
 Handling payment methods (credit cards, etc) is out of scope and is delegated to the payment processing partner.
+Handling different currencies is out of scope
