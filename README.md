@@ -13,9 +13,9 @@ You will integrate with a payment processor service. You can expect this service
 - The service handles subscriptions (subscription object + recurring payments).
 - To make a one-time payment (deposit), it works as follows:
   - You create a payment intent in the service API
-  - You get an id and a token to send back to your frontend
+  - You get an payment intent id and a token to send back to your frontend
   - All the payment flows happens in the frontend
-  - You will receive webhooks with updates on all payments and subscriptions
+  - You will receive webhooks with updates on the payment intent and the associated payment
 
 # Scope
 Authentication and user management is out of scope
